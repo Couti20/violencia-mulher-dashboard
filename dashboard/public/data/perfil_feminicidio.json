@@ -1,0 +1,310 @@
+{
+  "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2025 — Painel 07",
+  "total_feminicidios": 1475,
+  "raca_cor": [
+    {
+      "raca": "Amarela",
+      "pct": 0.16,
+      "qtd": 2
+    },
+    {
+      "raca": "Branca",
+      "pct": 35.71,
+      "qtd": 527
+    },
+    {
+      "raca": "Indígena",
+      "pct": 0.56,
+      "qtd": 8
+    },
+    {
+      "raca": "Negra",
+      "pct": 63.57,
+      "qtd": 938
+    }
+  ],
+  "faixa_etaria": [
+    {
+      "faixa": "0-11",
+      "feminicidio_pct": 0.74,
+      "feminicidio_qtd": 11,
+      "mvi_pct": 2.47
+    },
+    {
+      "faixa": "12-17",
+      "feminicidio_pct": 3.79,
+      "feminicidio_qtd": 56,
+      "mvi_pct": 5.67
+    },
+    {
+      "faixa": "18-24",
+      "feminicidio_pct": 13.61,
+      "feminicidio_qtd": 201,
+      "mvi_pct": 17.24
+    },
+    {
+      "faixa": "25-29",
+      "feminicidio_pct": 13.88,
+      "feminicidio_qtd": 205,
+      "mvi_pct": 13.84
+    },
+    {
+      "faixa": "30-34",
+      "feminicidio_pct": 13.88,
+      "feminicidio_qtd": 205,
+      "mvi_pct": 12.8
+    },
+    {
+      "faixa": "35-39",
+      "feminicidio_pct": 15.57,
+      "feminicidio_qtd": 230,
+      "mvi_pct": 12.93
+    },
+    {
+      "faixa": "40-44",
+      "feminicidio_pct": 13.61,
+      "feminicidio_qtd": 201,
+      "mvi_pct": 11.39
+    },
+    {
+      "faixa": "45-49",
+      "feminicidio_pct": 8.26,
+      "feminicidio_qtd": 122,
+      "mvi_pct": 6.95
+    },
+    {
+      "faixa": "50-54",
+      "feminicidio_pct": 6.16,
+      "feminicidio_qtd": 91,
+      "mvi_pct": 5.19
+    },
+    {
+      "faixa": "55-59",
+      "feminicidio_pct": 3.25,
+      "feminicidio_qtd": 48,
+      "mvi_pct": 3.7
+    },
+    {
+      "faixa": "60 e +",
+      "feminicidio_pct": 7.24,
+      "feminicidio_qtd": 107,
+      "mvi_pct": 7.82
+    }
+  ],
+  "comparativo_etario": [
+    {
+      "faixa": "0-11",
+      "pct_2023": 1,
+      "pct_2024": 0.74,
+      "qtd_2024": 11,
+      "variacao": -25.52
+    },
+    {
+      "faixa": "12-17",
+      "pct_2023": 2.9,
+      "pct_2024": 3.79,
+      "qtd_2024": 56,
+      "variacao": 30.74
+    },
+    {
+      "faixa": "18-24",
+      "pct_2023": 16.7,
+      "pct_2024": 13.61,
+      "qtd_2024": 201,
+      "variacao": -18.51
+    },
+    {
+      "faixa": "25-29",
+      "pct_2023": 14.4,
+      "pct_2024": 13.88,
+      "qtd_2024": 205,
+      "variacao": -3.61
+    },
+    {
+      "faixa": "30-34",
+      "pct_2023": 13,
+      "pct_2024": 13.88,
+      "qtd_2024": 205,
+      "variacao": 6.77
+    },
+    {
+      "faixa": "35-39",
+      "pct_2023": 13.6,
+      "pct_2024": 15.57,
+      "qtd_2024": 230,
+      "variacao": 14.5
+    },
+    {
+      "faixa": "40-44",
+      "pct_2023": 13.4,
+      "pct_2024": 13.61,
+      "qtd_2024": 201,
+      "variacao": 1.56
+    },
+    {
+      "faixa": "45-49",
+      "pct_2023": 9.5,
+      "pct_2024": 8.26,
+      "qtd_2024": 122,
+      "variacao": -13.05
+    },
+    {
+      "faixa": "50-54",
+      "pct_2023": 5.4,
+      "pct_2024": 6.16,
+      "qtd_2024": 91,
+      "variacao": 14.1
+    },
+    {
+      "faixa": "55-59",
+      "pct_2023": 4.1,
+      "pct_2024": 3.25,
+      "qtd_2024": 48,
+      "variacao": -20.74
+    },
+    {
+      "faixa": "60 e +",
+      "pct_2023": 6,
+      "pct_2024": 7.24,
+      "qtd_2024": 107,
+      "variacao": 20.74
+    }
+  ],
+  "local_ocorrencia": [
+    {
+      "local": "Residência",
+      "feminicidio_pct": 64.31,
+      "feminicidio_qtd": 949,
+      "mvi_pct": 46.49
+    },
+    {
+      "local": "Via pública",
+      "feminicidio_pct": 21.22,
+      "feminicidio_qtd": 313,
+      "mvi_pct": 36.63
+    },
+    {
+      "local": "Outros",
+      "feminicidio_pct": 5.77,
+      "feminicidio_qtd": 85,
+      "mvi_pct": 7.18
+    },
+    {
+      "local": "Estabelecimento comercial/financeiro",
+      "feminicidio_pct": 3.41,
+      "feminicidio_qtd": 50,
+      "mvi_pct": 4.2
+    },
+    {
+      "local": "Sítio e fazendas",
+      "feminicidio_pct": 2.28,
+      "feminicidio_qtd": 34,
+      "mvi_pct": 1.88
+    },
+    {
+      "local": "Área rural",
+      "feminicidio_pct": 1.87,
+      "feminicidio_qtd": 28,
+      "mvi_pct": 1.84
+    },
+    {
+      "local": "Hospital",
+      "feminicidio_pct": 1.14,
+      "feminicidio_qtd": 17,
+      "mvi_pct": 1.75
+    },
+    {
+      "local": "Transporte (público ou privado)",
+      "feminicidio_pct": 0,
+      "feminicidio_qtd": 0,
+      "mvi_pct": 0.03
+    }
+  ],
+  "meio_utilizado": [
+    {
+      "meio": "Arma branca",
+      "feminicidio_pct": 48.43,
+      "feminicidio_qtd": 714,
+      "mvi_pct": 28.86
+    },
+    {
+      "meio": "Arma de fogo",
+      "feminicidio_pct": 23.6,
+      "feminicidio_qtd": 348,
+      "mvi_pct": 48.29
+    },
+    {
+      "meio": "Outro",
+      "feminicidio_pct": 12.87,
+      "feminicidio_qtd": 190,
+      "mvi_pct": 12.47
+    },
+    {
+      "meio": "Agressão",
+      "feminicidio_pct": 12.62,
+      "feminicidio_qtd": 186,
+      "mvi_pct": 8.15
+    },
+    {
+      "meio": "Objeto contundente",
+      "feminicidio_pct": 2.48,
+      "feminicidio_qtd": 37,
+      "mvi_pct": 2.23
+    }
+  ],
+  "relacao_autor": [
+    {
+      "relacao": "Companheiro",
+      "feminicidio_pct": 60.69,
+      "feminicidio_qtd": 895,
+      "mvi_pct": 38.42
+    },
+    {
+      "relacao": "Ex-companheiro",
+      "feminicidio_pct": 19.08,
+      "feminicidio_qtd": 281,
+      "mvi_pct": 12.01
+    },
+    {
+      "relacao": "Outros familiares",
+      "feminicidio_pct": 10.98,
+      "feminicidio_qtd": 162,
+      "mvi_pct": 10.12
+    },
+    {
+      "relacao": "Desconhecidos",
+      "feminicidio_pct": 5.78,
+      "feminicidio_qtd": 85,
+      "mvi_pct": 28.47
+    },
+    {
+      "relacao": "Outros conhecidos",
+      "feminicidio_pct": 3.47,
+      "feminicidio_qtd": 51,
+      "mvi_pct": 10.98
+    }
+  ],
+  "sexo_autor": [
+    {
+      "tipo": "Apenas autoras do sexo feminino",
+      "feminicidio_pct": 1.87,
+      "feminicidio_qtd": 28,
+      "mvi_mulheres_pct": 6.75,
+      "mvi_homens_pct": 4.41
+    },
+    {
+      "tipo": "Apenas autores do sexo masculino",
+      "feminicidio_pct": 97.04,
+      "feminicidio_qtd": 1431,
+      "mvi_mulheres_pct": 87.31,
+      "mvi_homens_pct": 91.49
+    },
+    {
+      "tipo": "Autoria múltipla",
+      "feminicidio_pct": 1.09,
+      "feminicidio_qtd": 16,
+      "mvi_mulheres_pct": 5.93,
+      "mvi_homens_pct": 4.1
+    }
+  ]
+}

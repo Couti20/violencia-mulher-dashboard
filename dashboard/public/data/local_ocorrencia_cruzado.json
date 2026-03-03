@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "titulo": "Local de Ocorrência — Denúncias vs. Notificações",
+    "descricao": "Onde a violência acontece, comparando as duas fontes.",
+    "nota": "Locais do Disque 100 foram agrupados (ex: Casa da Vítima + Casa do Suspeito = Residência).",
+    "fonte_a": "Disque 100 — ONDH (2024)",
+    "fonte_b": "SINAN — DATASUS (2024)"
+  },
+  "dados": [
+    {
+      "local": "Residência",
+      "disque100": 3688053,
+      "sinan": 301386
+    },
+    {
+      "local": "Via Pública",
+      "disque100": 91502,
+      "sinan": 38107
+    },
+    {
+      "local": "Bar/Similar",
+      "disque100": 6255,
+      "sinan": 7352
+    },
+    {
+      "local": "Comércio/Serviços",
+      "disque100": 39714,
+      "sinan": 7610
+    },
+    {
+      "local": "Escola",
+      "disque100": 4577,
+      "sinan": 8540
+    },
+    {
+      "local": "Habitação Coletiva",
+      "disque100": 0,
+      "sinan": 2667
+    },
+    {
+      "local": "Outros",
+      "disque100": 519175,
+      "sinan": 23362
+    },
+    {
+      "local": "Não Informado",
+      "disque100": 0,
+      "sinan": 35943
+    }
+  ]
+}

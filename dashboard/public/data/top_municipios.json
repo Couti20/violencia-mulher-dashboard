@@ -1,0 +1,1210 @@
+{
+  "meta": {
+    "titulo": "Municípios com Mais Denúncias",
+    "descricao": "Ranking dos municípios com maior volume de ligações ao Disque 100.",
+    "nota": "Dado exclusivo do Disque 100. O SINAN não possui município no recorte analisado.",
+    "fonte": "Disque 100 — ONDH (2024)"
+  },
+  "dados": [
+    {
+      "municipio": "SÃO PAULO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 339002
+    },
+    {
+      "municipio": "RIO DE JANEIRO - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 228146
+    },
+    {
+      "municipio": "BELO HORIZONTE - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 97325
+    },
+    {
+      "municipio": "BRASÍLIA - DF",
+      "uf": "DF",
+      "regiao": "Centro-Oeste",
+      "total": 86710
+    },
+    {
+      "municipio": "MANAUS - AM",
+      "uf": "AM",
+      "regiao": "Norte",
+      "total": 73608
+    },
+    {
+      "municipio": "FORTALEZA - CE",
+      "uf": "CE",
+      "regiao": "Nordeste",
+      "total": 70879
+    },
+    {
+      "municipio": "SALVADOR - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 69045
+    },
+    {
+      "municipio": "RECIFE - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 51888
+    },
+    {
+      "municipio": "PORTO ALEGRE - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 42674
+    },
+    {
+      "municipio": "CAMPINAS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 39358
+    },
+    {
+      "municipio": "GUARULHOS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 36444
+    },
+    {
+      "municipio": "CAMPO GRANDE - MS",
+      "uf": "MS",
+      "regiao": "Centro-Oeste",
+      "total": 36243
+    },
+    {
+      "municipio": "CURITIBA - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 35229
+    },
+    {
+      "municipio": "DUQUE DE CAXIAS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 33674
+    },
+    {
+      "municipio": "NOVA IGUAÇU - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 33302
+    },
+    {
+      "municipio": "GOIÂNIA - GO",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "total": 31508
+    },
+    {
+      "municipio": "NATAL - RN",
+      "uf": "RN",
+      "regiao": "Nordeste",
+      "total": 31246
+    },
+    {
+      "municipio": "SÃO JOSÉ DOS CAMPOS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 27478
+    },
+    {
+      "municipio": "SÃO GONÇALO - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 26551
+    },
+    {
+      "municipio": "BELÉM - PA",
+      "uf": "PA",
+      "regiao": "Norte",
+      "total": 23651
+    },
+    {
+      "municipio": "SÃO LUÍS - MA",
+      "uf": "MA",
+      "regiao": "Nordeste",
+      "total": 23559
+    },
+    {
+      "municipio": "OSASCO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 23394
+    },
+    {
+      "municipio": "MACEIÓ - AL",
+      "uf": "AL",
+      "regiao": "Nordeste",
+      "total": 21821
+    },
+    {
+      "municipio": "CONTAGEM - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 21726
+    },
+    {
+      "municipio": "TERESINA - PI",
+      "uf": "PI",
+      "regiao": "Nordeste",
+      "total": 20731
+    },
+    {
+      "municipio": "SÃO BERNARDO DO CAMPO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 19526
+    },
+    {
+      "municipio": "JUIZ DE FORA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 19240
+    },
+    {
+      "municipio": "MAUÁ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 18596
+    },
+    {
+      "municipio": "SOROCABA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 18524
+    },
+    {
+      "municipio": "CAMPOS DOS GOYTACAZES - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 18231
+    },
+    {
+      "municipio": "VOLTA REDONDA - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 17611
+    },
+    {
+      "municipio": "BELFORD ROXO - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 16473
+    },
+    {
+      "municipio": "ARACAJU - SE",
+      "uf": "SE",
+      "regiao": "Nordeste",
+      "total": 16455
+    },
+    {
+      "municipio": "FEIRA DE SANTANA - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 16394
+    },
+    {
+      "municipio": "SANTO ANDRÉ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 16372
+    },
+    {
+      "municipio": "JOÃO PESSOA - PB",
+      "uf": "PB",
+      "regiao": "Nordeste",
+      "total": 16296
+    },
+    {
+      "municipio": "RIBEIRÃO PRETO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 16129
+    },
+    {
+      "municipio": "ITAQUAQUECETUBA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 16102
+    },
+    {
+      "municipio": "UBERLÂNDIA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 15647
+    },
+    {
+      "municipio": "SERRA - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 15520
+    },
+    {
+      "municipio": "BAURU - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 15339
+    },
+    {
+      "municipio": "FLORIANÓPOLIS - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 15339
+    },
+    {
+      "municipio": "JABOATÃO DOS GUARARAPES - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 15137
+    },
+    {
+      "municipio": "NITERÓI - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 13885
+    },
+    {
+      "municipio": "VILA VELHA - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 13529
+    },
+    {
+      "municipio": "PORTO VELHO - RO",
+      "uf": "RO",
+      "regiao": "Norte",
+      "total": 13329
+    },
+    {
+      "municipio": "CAXIAS DO SUL - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 13196
+    },
+    {
+      "municipio": "BETIM - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 12745
+    },
+    {
+      "municipio": "APARECIDA DE GOIÂNIA - GO",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "total": 12709
+    },
+    {
+      "municipio": "CUIABÁ - MT",
+      "uf": "MT",
+      "regiao": "Centro-Oeste",
+      "total": 12573
+    },
+    {
+      "municipio": "JOINVILLE - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 12530
+    },
+    {
+      "municipio": "SÃO JOÃO DE MERITI - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 12126
+    },
+    {
+      "municipio": "CARIACICA - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 11866
+    },
+    {
+      "municipio": "MONTES CLAROS - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 11612
+    },
+    {
+      "municipio": "UBERABA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 11611
+    },
+    {
+      "municipio": "MOGI DAS CRUZES - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 11488
+    },
+    {
+      "municipio": "SÃO VICENTE - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 11421
+    },
+    {
+      "municipio": "PIRACICABA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 11188
+    },
+    {
+      "municipio": "OLINDA - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 10980
+    },
+    {
+      "municipio": "SÃO JOSÉ DO RIO PRETO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 10759
+    },
+    {
+      "municipio": "TAUBATÉ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 10756
+    },
+    {
+      "municipio": "RIBEIRÃO DAS NEVES - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 10379
+    },
+    {
+      "municipio": "PETROLINA - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 10029
+    },
+    {
+      "municipio": "BLUMENAU - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 9977
+    },
+    {
+      "municipio": "PETRÓPOLIS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 9507
+    },
+    {
+      "municipio": "CAMPINA GRANDE - PB",
+      "uf": "PB",
+      "regiao": "Nordeste",
+      "total": 9348
+    },
+    {
+      "municipio": "JUNDIAÍ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 9067
+    },
+    {
+      "municipio": "VITÓRIA - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 9049
+    },
+    {
+      "municipio": "CARAPICUÍBA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 8894
+    },
+    {
+      "municipio": "SANTOS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 8882
+    },
+    {
+      "municipio": "PELOTAS - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 8653
+    },
+    {
+      "municipio": "LONDRINA - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 8613
+    },
+    {
+      "municipio": "MAGÉ - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 8586
+    },
+    {
+      "municipio": "PRAIA GRANDE - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 8517
+    },
+    {
+      "municipio": "SANTA LUZIA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 8510
+    },
+    {
+      "municipio": "CANOAS - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 8335
+    },
+    {
+      "municipio": "RIO BRANCO - AC",
+      "uf": "AC",
+      "regiao": "Norte",
+      "total": 8238
+    },
+    {
+      "municipio": "QUEIMADOS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 8065
+    },
+    {
+      "municipio": "CABO FRIO - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 7967
+    },
+    {
+      "municipio": "ANÁPOLIS - GO",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "total": 7952
+    },
+    {
+      "municipio": "PAULISTA - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 7834
+    },
+    {
+      "municipio": "PARNAÍBA - PI",
+      "uf": "PI",
+      "regiao": "Nordeste",
+      "total": 7721
+    },
+    {
+      "municipio": "DIADEMA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 7708
+    },
+    {
+      "municipio": "SUZANO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 7513
+    },
+    {
+      "municipio": "MARÍLIA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 7494
+    },
+    {
+      "municipio": "GUARUJÁ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 7388
+    },
+    {
+      "municipio": "FOZ DO IGUAÇU - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 7376
+    },
+    {
+      "municipio": "FRANCA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 7348
+    },
+    {
+      "municipio": "VALPARAÍSO DE GOIÁS - GO",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "total": 7224
+    },
+    {
+      "municipio": "FRANCISCO MORATO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 7108
+    },
+    {
+      "municipio": "CARUARU - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 6975
+    },
+    {
+      "municipio": "SÃO JOSÉ - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 6745
+    },
+    {
+      "municipio": "LUZIÂNIA - GO",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "total": 6709
+    },
+    {
+      "municipio": "GRAVATAÍ - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 6705
+    },
+    {
+      "municipio": "DIVINÓPOLIS - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 6682
+    },
+    {
+      "municipio": "ANANINDEUA - PA",
+      "uf": "PA",
+      "regiao": "Norte",
+      "total": 6583
+    },
+    {
+      "municipio": "VITÓRIA DA CONQUISTA - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 6577
+    },
+    {
+      "municipio": "SETE LAGOAS - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 6553
+    },
+    {
+      "municipio": "COTIA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6551
+    },
+    {
+      "municipio": "PALHOÇA - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 6528
+    },
+    {
+      "municipio": "BARUERI - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6506
+    },
+    {
+      "municipio": "NOVA FRIBURGO - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 6497
+    },
+    {
+      "municipio": "PRESIDENTE PRUDENTE - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6492
+    },
+    {
+      "municipio": "PARNAMIRIM - RN",
+      "uf": "RN",
+      "regiao": "Nordeste",
+      "total": 6476
+    },
+    {
+      "municipio": "NOVO HAMBURGO - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 6427
+    },
+    {
+      "municipio": "PINDAMONHANGABA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6418
+    },
+    {
+      "municipio": "VIAMÃO - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 6410
+    },
+    {
+      "municipio": "ITAPEVI - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6281
+    },
+    {
+      "municipio": "SANTA MARIA - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 6132
+    },
+    {
+      "municipio": "SÃO CARLOS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6080
+    },
+    {
+      "municipio": "LIMEIRA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 6077
+    },
+    {
+      "municipio": "MARINGÁ - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 6035
+    },
+    {
+      "municipio": "MESQUITA - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 6032
+    },
+    {
+      "municipio": "PONTA GROSSA - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 6009
+    },
+    {
+      "municipio": "CASCAVEL - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 5996
+    },
+    {
+      "municipio": "NILÓPOLIS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 5952
+    },
+    {
+      "municipio": "TABOÃO DA SERRA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5897
+    },
+    {
+      "municipio": "CAUCAIA - CE",
+      "uf": "CE",
+      "regiao": "Nordeste",
+      "total": 5804
+    },
+    {
+      "municipio": "SÃO LEOPOLDO - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 5803
+    },
+    {
+      "municipio": "LAGES - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 5734
+    },
+    {
+      "municipio": "CARAGUATATUBA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5644
+    },
+    {
+      "municipio": "JACAREÍ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5618
+    },
+    {
+      "municipio": "RIO GRANDE - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 5574
+    },
+    {
+      "municipio": "ARARAQUARA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5558
+    },
+    {
+      "municipio": "SUMARÉ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5523
+    },
+    {
+      "municipio": "IPATINGA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 5505
+    },
+    {
+      "municipio": "MOSSORÓ - RN",
+      "uf": "RN",
+      "regiao": "Nordeste",
+      "total": 5498
+    },
+    {
+      "municipio": "CAMAÇARI - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 5462
+    },
+    {
+      "municipio": "RESENDE - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 5448
+    },
+    {
+      "municipio": "EMBU DAS ARTES - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5431
+    },
+    {
+      "municipio": "SIMÕES FILHO - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 5426
+    },
+    {
+      "municipio": "MARICÁ - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 5420
+    },
+    {
+      "municipio": "ALVORADA - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 5403
+    },
+    {
+      "municipio": "ITABORAÍ - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 5402
+    },
+    {
+      "municipio": "CEARÁ-MIRIM - RN",
+      "uf": "RN",
+      "regiao": "Nordeste",
+      "total": 5335
+    },
+    {
+      "municipio": "ITAJAÍ - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 5324
+    },
+    {
+      "municipio": "MACAPÁ - AP",
+      "uf": "AP",
+      "regiao": "Norte",
+      "total": 5303
+    },
+    {
+      "municipio": "BARRA MANSA - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 5269
+    },
+    {
+      "municipio": "HORTOLÂNDIA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5261
+    },
+    {
+      "municipio": "GOVERNADOR VALADARES - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 5175
+    },
+    {
+      "municipio": "SÃO JOSÉ DOS PINHAIS - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 5084
+    },
+    {
+      "municipio": "ITAGUAÍ - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 5074
+    },
+    {
+      "municipio": "ITANHAÉM - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 5043
+    },
+    {
+      "municipio": "BARRETOS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4997
+    },
+    {
+      "municipio": "IBIRITÉ - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 4981
+    },
+    {
+      "municipio": "MACAÉ - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 4978
+    },
+    {
+      "municipio": "BOA VISTA - RR",
+      "uf": "RR",
+      "regiao": "Norte",
+      "total": 4977
+    },
+    {
+      "municipio": "TERESÓPOLIS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 4975
+    },
+    {
+      "municipio": "DOURADOS - MS",
+      "uf": "MS",
+      "regiao": "Centro-Oeste",
+      "total": 4955
+    },
+    {
+      "municipio": "GUARATINGUETÁ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4944
+    },
+    {
+      "municipio": "PASSO FUNDO - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 4889
+    },
+    {
+      "municipio": "FERRAZ DE VASCONCELOS - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4882
+    },
+    {
+      "municipio": "RIO CLARO - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4858
+    },
+    {
+      "municipio": "CHAPECÓ - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 4795
+    },
+    {
+      "municipio": "ITAPETININGA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4735
+    },
+    {
+      "municipio": "NOSSA SENHORA DO SOCORRO - SE",
+      "uf": "SE",
+      "regiao": "Nordeste",
+      "total": 4733
+    },
+    {
+      "municipio": "POÇOS DE CALDAS - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 4678
+    },
+    {
+      "municipio": "CACHOEIRO DE ITAPEMIRIM - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 4623
+    },
+    {
+      "municipio": "MARACANAÚ - CE",
+      "uf": "CE",
+      "regiao": "Nordeste",
+      "total": 4603
+    },
+    {
+      "municipio": "ÁGUAS LINDAS DE GOIÁS - GO",
+      "uf": "GO",
+      "regiao": "Centro-Oeste",
+      "total": 4581
+    },
+    {
+      "municipio": "INDAIATUBA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4524
+    },
+    {
+      "municipio": "IMPERATRIZ - MA",
+      "uf": "MA",
+      "regiao": "Nordeste",
+      "total": 4520
+    },
+    {
+      "municipio": "ARAÇATUBA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4394
+    },
+    {
+      "municipio": "ARAPIRACA - AL",
+      "uf": "AL",
+      "regiao": "Nordeste",
+      "total": 4387
+    },
+    {
+      "municipio": "SANTARÉM - PA",
+      "uf": "PA",
+      "regiao": "Norte",
+      "total": 4382
+    },
+    {
+      "municipio": "LAURO DE FREITAS - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 4363
+    },
+    {
+      "municipio": "AMERICANA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4284
+    },
+    {
+      "municipio": "ANDRELÂNDIA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 4256
+    },
+    {
+      "municipio": "ILHÉUS - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 4235
+    },
+    {
+      "municipio": "MOGI GUAÇU - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4217
+    },
+    {
+      "municipio": "CACHOEIRINHA - RS",
+      "uf": "RS",
+      "regiao": "Sul",
+      "total": 4212
+    },
+    {
+      "municipio": "ITABUNA - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 4199
+    },
+    {
+      "municipio": "FRANCO DA ROCHA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 4006
+    },
+    {
+      "municipio": "ANGRA DOS REIS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 3980
+    },
+    {
+      "municipio": "ITU - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 3954
+    },
+    {
+      "municipio": "SABARÁ - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 3926
+    },
+    {
+      "municipio": "ARARUAMA - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 3900
+    },
+    {
+      "municipio": "ITAPECERICA DA SERRA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 3897
+    },
+    {
+      "municipio": "GUARAPARI - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 3877
+    },
+    {
+      "municipio": "RIO DAS OSTRAS - RJ",
+      "uf": "RJ",
+      "regiao": "Sudeste",
+      "total": 3866
+    },
+    {
+      "municipio": "COLOMBO - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 3854
+    },
+    {
+      "municipio": "PALMAS - TO",
+      "uf": "TO",
+      "regiao": "Norte",
+      "total": 3819
+    },
+    {
+      "municipio": "VÁRZEA GRANDE - MT",
+      "uf": "MT",
+      "regiao": "Centro-Oeste",
+      "total": 3787
+    },
+    {
+      "municipio": "CONSELHEIRO LAFAIETE - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 3784
+    },
+    {
+      "municipio": "BOTUCATU - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 3776
+    },
+    {
+      "municipio": "BRAGANÇA PAULISTA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 3754
+    },
+    {
+      "municipio": "LINHARES - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 3750
+    },
+    {
+      "municipio": "GUARAPUAVA - PR",
+      "uf": "PR",
+      "regiao": "Sul",
+      "total": 3740
+    },
+    {
+      "municipio": "CABO DE SANTO AGOSTINHO - PE",
+      "uf": "PE",
+      "regiao": "Nordeste",
+      "total": 3685
+    },
+    {
+      "municipio": "CASA NOVA - BA",
+      "uf": "BA",
+      "regiao": "Nordeste",
+      "total": 3673
+    },
+    {
+      "municipio": "POUSO ALEGRE - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 3639
+    },
+    {
+      "municipio": "ITAÚNA - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 3598
+    },
+    {
+      "municipio": "JARAGUÁ DO SUL - SC",
+      "uf": "SC",
+      "regiao": "Sul",
+      "total": 3589
+    },
+    {
+      "municipio": "CASTANHAL - PA",
+      "uf": "PA",
+      "regiao": "Norte",
+      "total": 3537
+    },
+    {
+      "municipio": "SÃO JOSÉ DE RIBAMAR - MA",
+      "uf": "MA",
+      "regiao": "Nordeste",
+      "total": 3525
+    },
+    {
+      "municipio": "JUAZEIRO DO NORTE - CE",
+      "uf": "CE",
+      "regiao": "Nordeste",
+      "total": 3473
+    },
+    {
+      "municipio": "VESPASIANO - MG",
+      "uf": "MG",
+      "regiao": "Sudeste",
+      "total": 3468
+    },
+    {
+      "municipio": "AVARÉ - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 3421
+    },
+    {
+      "municipio": "COLATINA - ES",
+      "uf": "ES",
+      "regiao": "Sudeste",
+      "total": 3389
+    },
+    {
+      "municipio": "ATIBAIA - SP",
+      "uf": "SP",
+      "regiao": "Sudeste",
+      "total": 3342
+    }
+  ]
+}

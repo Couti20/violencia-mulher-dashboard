@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "titulo": "Relação da Vítima com o Agressor",
+    "descricao": "Quem são os agressores denunciados ao Disque 100.",
+    "fonte": "Disque 100 — ONDH (2024)"
+  },
+  "dados": [
+    {
+      "relacao": "MÃE",
+      "total": 1067878
+    },
+    {
+      "relacao": "FILHO(A)",
+      "total": 844236
+    },
+    {
+      "relacao": "OUTROS",
+      "total": 387301
+    },
+    {
+      "relacao": "PAI",
+      "total": 322555
+    },
+    {
+      "relacao": "IRMÃO(Ã)",
+      "total": 185269
+    },
+    {
+      "relacao": "VIZINHO(A)",
+      "total": 181275
+    },
+    {
+      "relacao": "ESPOSA(O)",
+      "total": 107467
+    },
+    {
+      "relacao": "COMPANHEIRO(A)",
+      "total": 101203
+    },
+    {
+      "relacao": "PADRASTO/MADRASTA",
+      "total": 93429
+    },
+    {
+      "relacao": "OUTROS FAMILIARES",
+      "total": 87639
+    },
+    {
+      "relacao": "EX-COMPANHEIRO(A)",
+      "total": 77489
+    },
+    {
+      "relacao": "DESCONHECIDO(A)",
+      "total": 65084
+    },
+    {
+      "relacao": "AVÔ(Ó)",
+      "total": 60539
+    },
+    {
+      "relacao": "NETO(A)",
+      "total": 60399
+    },
+    {
+      "relacao": "PRESTADOR(A) DE SERVIÇO",
+      "total": 59959
+    },
+    {
+      "relacao": "DIRETOR(A) DE UNIDADE PRISIONAL",
+      "total": 58968
+    },
+    {
+      "relacao": "TIO(A)",
+      "total": 52451
+    },
+    {
+      "relacao": "SOBRINHO(A)",
+      "total": 50698
+    },
+    {
+      "relacao": "FUNCIONÁRIO, VOLUNTÁRIO OU PRESTADOR DE SERVIÇO PARA INSTITUIÇÃO",
+      "total": 47571
+    },
+    {
+      "relacao": "EMPREGADOR/PATRÃO (HIERARQUICAMENTE SUPERIOR)",
+      "total": 41279
+    }
+  ]
+}

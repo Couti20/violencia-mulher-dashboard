@@ -1,0 +1,834 @@
+{
+  "resumo": {
+    "consumado_2024": 1475,
+    "tentativa_2024": 3870,
+    "tentativa_2023": 3238,
+    "total_2024": 5345,
+    "variacao_tentativa_pct": 18.99,
+    "taxa_tentativa_2024": 3.55,
+    "proporcao_tent_fem_2024": 43.21,
+    "tent_hom_total_2024": 8957,
+    "estupro_0_17_2024": 3158,
+    "estupro_0_17_2023": 2802
+  },
+  "consumado_por_uf": [
+    {
+      "uf": "SP",
+      "uf_nome": "São Paulo",
+      "consumado_2024": 221
+    },
+    {
+      "uf": "MG",
+      "uf_nome": "Minas Gerais",
+      "consumado_2024": 186
+    },
+    {
+      "uf": "BA",
+      "uf_nome": "Bahia",
+      "consumado_2024": 115
+    },
+    {
+      "uf": "RJ",
+      "uf_nome": "Rio de Janeiro",
+      "consumado_2024": 99
+    },
+    {
+      "uf": "RS",
+      "uf_nome": "Rio Grande do Sul",
+      "consumado_2024": 85
+    },
+    {
+      "uf": "PE",
+      "uf_nome": "Pernambuco",
+      "consumado_2024": 82
+    },
+    {
+      "uf": "PR",
+      "uf_nome": "Paraná",
+      "consumado_2024": 81
+    },
+    {
+      "uf": "PA",
+      "uf_nome": "Pará",
+      "consumado_2024": 57
+    },
+    {
+      "uf": "SC",
+      "uf_nome": "Santa Catarina",
+      "consumado_2024": 57
+    },
+    {
+      "uf": "GO",
+      "uf_nome": "Goiás",
+      "consumado_2024": 56
+    },
+    {
+      "uf": "MA",
+      "uf_nome": "Maranhão",
+      "consumado_2024": 50
+    },
+    {
+      "uf": "MT",
+      "uf_nome": "Mato Grosso",
+      "consumado_2024": 46
+    },
+    {
+      "uf": "CE",
+      "uf_nome": "Ceará",
+      "consumado_2024": 42
+    },
+    {
+      "uf": "ES",
+      "uf_nome": "Espírito Santo",
+      "consumado_2024": 35
+    },
+    {
+      "uf": "PB",
+      "uf_nome": "Paraíba",
+      "consumado_2024": 34
+    },
+    {
+      "uf": "DF",
+      "uf_nome": "Distrito Federal",
+      "consumado_2024": 31
+    },
+    {
+      "uf": "MS",
+      "uf_nome": "Mato Grosso do Sul",
+      "consumado_2024": 30
+    },
+    {
+      "uf": "PI",
+      "uf_nome": "Piauí",
+      "consumado_2024": 28
+    },
+    {
+      "uf": "RN",
+      "uf_nome": "Rio Grande do Norte",
+      "consumado_2024": 24
+    },
+    {
+      "uf": "AM",
+      "uf_nome": "Amazonas",
+      "consumado_2024": 23
+    },
+    {
+      "uf": "RO",
+      "uf_nome": "Rondônia",
+      "consumado_2024": 21
+    },
+    {
+      "uf": "AL",
+      "uf_nome": "Alagoas",
+      "consumado_2024": 18
+    },
+    {
+      "uf": "TO",
+      "uf_nome": "Tocantins",
+      "consumado_2024": 18
+    },
+    {
+      "uf": "SE",
+      "uf_nome": "Sergipe",
+      "consumado_2024": 16
+    },
+    {
+      "uf": "AC",
+      "uf_nome": "Acre",
+      "consumado_2024": 10
+    },
+    {
+      "uf": "RR",
+      "uf_nome": "Roraima",
+      "consumado_2024": 6
+    },
+    {
+      "uf": "AP",
+      "uf_nome": "Amapá",
+      "consumado_2024": 4
+    }
+  ],
+  "tentativa_por_uf": [
+    {
+      "uf": "SP",
+      "uf_nome": "São Paulo",
+      "tent_fem_2023": 424,
+      "tent_fem_2024": 646,
+      "taxa_2024": 2.72,
+      "variacao": 51.91,
+      "tent_hom_2023": 823,
+      "tent_hom_2024": 1217,
+      "proporcao_2024": 53.08
+    },
+    {
+      "uf": "RJ",
+      "uf_nome": "Rio de Janeiro",
+      "tent_fem_2023": 308,
+      "tent_fem_2024": 382,
+      "taxa_2024": 4.23,
+      "variacao": 23.97,
+      "tent_hom_2023": 580,
+      "tent_hom_2024": 737,
+      "proporcao_2024": 51.83
+    },
+    {
+      "uf": "BA",
+      "uf_nome": "Bahia",
+      "tent_fem_2023": 184,
+      "tent_fem_2024": 250,
+      "taxa_2024": 3.28,
+      "variacao": 35.61,
+      "tent_hom_2023": 604,
+      "tent_hom_2024": 732,
+      "proporcao_2024": 34.15
+    },
+    {
+      "uf": "MG",
+      "uf_nome": "Minas Gerais",
+      "tent_fem_2023": 168,
+      "tent_fem_2024": 248,
+      "taxa_2024": 2.28,
+      "variacao": 47.06,
+      "tent_hom_2023": 402,
+      "tent_hom_2024": 559,
+      "proporcao_2024": 44.36
+    },
+    {
+      "uf": "RS",
+      "uf_nome": "Rio Grande do Sul",
+      "tent_fem_2023": 237,
+      "tent_fem_2024": 235,
+      "taxa_2024": 4.07,
+      "variacao": -0.92,
+      "tent_hom_2023": 630,
+      "tent_hom_2024": 534,
+      "proporcao_2024": 44.01
+    },
+    {
+      "uf": "PA",
+      "uf_nome": "Pará",
+      "tent_fem_2023": 234,
+      "tent_fem_2024": 211,
+      "taxa_2024": 4.89,
+      "variacao": -10.34,
+      "tent_hom_2023": 435,
+      "tent_hom_2024": 369,
+      "proporcao_2024": 57.18
+    },
+    {
+      "uf": "SC",
+      "uf_nome": "Santa Catarina",
+      "tent_fem_2023": 222,
+      "tent_fem_2024": 196,
+      "taxa_2024": 4.81,
+      "variacao": -13.16,
+      "tent_hom_2023": 348,
+      "tent_hom_2024": 340,
+      "proporcao_2024": 57.65
+    },
+    {
+      "uf": "GO",
+      "uf_nome": "Goiás",
+      "tent_fem_2023": 170,
+      "tent_fem_2024": 187,
+      "taxa_2024": 5.02,
+      "variacao": 8.82,
+      "tent_hom_2023": 383,
+      "tent_hom_2024": 393,
+      "proporcao_2024": 47.58
+    },
+    {
+      "uf": "PE",
+      "uf_nome": "Pernambuco",
+      "tent_fem_2023": 151,
+      "tent_fem_2024": 154,
+      "taxa_2024": 3.11,
+      "variacao": 1.72,
+      "tent_hom_2023": 381,
+      "tent_hom_2024": 385,
+      "proporcao_2024": 40.0
+    },
+    {
+      "uf": "PR",
+      "uf_nome": "Paraná",
+      "tent_fem_2023": 84,
+      "tent_fem_2024": 130,
+      "taxa_2024": 2.15,
+      "variacao": 53.77,
+      "tent_hom_2023": 211,
+      "tent_hom_2024": 261,
+      "proporcao_2024": 49.81
+    },
+    {
+      "uf": "DF",
+      "uf_nome": "Distrito Federal",
+      "tent_fem_2023": 105,
+      "tent_fem_2024": 111,
+      "taxa_2024": 7.12,
+      "variacao": 5.13,
+      "tent_hom_2023": 209,
+      "tent_hom_2024": 178,
+      "proporcao_2024": 62.36
+    },
+    {
+      "uf": "AM",
+      "uf_nome": "Amazonas",
+      "tent_fem_2023": 69,
+      "tent_fem_2024": 107,
+      "taxa_2024": 5.03,
+      "variacao": 53.6,
+      "tent_hom_2023": 105,
+      "tent_hom_2024": 175,
+      "proporcao_2024": 61.14
+    },
+    {
+      "uf": "MA",
+      "uf_nome": "Maranhão",
+      "tent_fem_2023": 59,
+      "tent_fem_2024": 107,
+      "taxa_2024": 3.01,
+      "variacao": 81.08,
+      "tent_hom_2023": 235,
+      "tent_hom_2024": 336,
+      "proporcao_2024": 31.85
+    },
+    {
+      "uf": "MS",
+      "uf_nome": "Mato Grosso do Sul",
+      "tent_fem_2023": 125,
+      "tent_fem_2024": 91,
+      "taxa_2024": 6.21,
+      "variacao": -27.81,
+      "tent_hom_2023": 185,
+      "tent_hom_2024": 169,
+      "proporcao_2024": 53.85
+    },
+    {
+      "uf": "ES",
+      "uf_nome": "Espírito Santo",
+      "tent_fem_2023": 78,
+      "tent_fem_2024": 85,
+      "taxa_2024": 4.06,
+      "variacao": 8.24,
+      "tent_hom_2023": 484,
+      "tent_hom_2024": 572,
+      "proporcao_2024": 14.86
+    },
+    {
+      "uf": "PI",
+      "uf_nome": "Piauí",
+      "tent_fem_2023": 63,
+      "tent_fem_2024": 85,
+      "taxa_2024": 4.93,
+      "variacao": 34.49,
+      "tent_hom_2023": 145,
+      "tent_hom_2024": 175,
+      "proporcao_2024": 48.57
+    },
+    {
+      "uf": "AL",
+      "uf_nome": "Alagoas",
+      "tent_fem_2023": 65,
+      "tent_fem_2024": 75,
+      "taxa_2024": 4.5,
+      "variacao": 15.3,
+      "tent_hom_2023": 189,
+      "tent_hom_2024": 185,
+      "proporcao_2024": 40.54
+    },
+    {
+      "uf": "CE",
+      "uf_nome": "Ceará",
+      "tent_fem_2023": 90,
+      "tent_fem_2024": 75,
+      "taxa_2024": 1.58,
+      "variacao": -17.0,
+      "tent_hom_2023": 308,
+      "tent_hom_2024": 318,
+      "proporcao_2024": 23.58
+    },
+    {
+      "uf": "SE",
+      "uf_nome": "Sergipe",
+      "tent_fem_2023": 58,
+      "tent_fem_2024": 69,
+      "taxa_2024": 5.81,
+      "variacao": 18.44,
+      "tent_hom_2023": 153,
+      "tent_hom_2024": 153,
+      "proporcao_2024": 45.1
+    },
+    {
+      "uf": "RN",
+      "uf_nome": "Rio Grande do Norte",
+      "tent_fem_2023": 39,
+      "tent_fem_2024": 67,
+      "taxa_2024": 3.79,
+      "variacao": 71.29,
+      "tent_hom_2023": 123,
+      "tent_hom_2024": 147,
+      "proporcao_2024": 45.58
+    },
+    {
+      "uf": "MT",
+      "uf_nome": "Mato Grosso",
+      "tent_fem_2023": 60,
+      "tent_fem_2024": 66,
+      "taxa_2024": 3.47,
+      "variacao": 8.24,
+      "tent_hom_2023": 347,
+      "tent_hom_2024": 341,
+      "proporcao_2024": 19.35
+    },
+    {
+      "uf": "TO",
+      "uf_nome": "Tocantins",
+      "tent_fem_2023": 50,
+      "tent_fem_2024": 63,
+      "taxa_2024": 8.04,
+      "variacao": 25.09,
+      "tent_hom_2023": 112,
+      "tent_hom_2024": 127,
+      "proporcao_2024": 49.61
+    },
+    {
+      "uf": "AP",
+      "uf_nome": "Amapá",
+      "tent_fem_2023": 48,
+      "tent_fem_2024": 55,
+      "taxa_2024": 13.71,
+      "variacao": 14.0,
+      "tent_hom_2023": 90,
+      "tent_hom_2024": 97,
+      "proporcao_2024": 56.7
+    },
+    {
+      "uf": "RO",
+      "uf_nome": "Rondônia",
+      "tent_fem_2023": 56,
+      "tent_fem_2024": 53,
+      "taxa_2024": 6.11,
+      "variacao": -5.74,
+      "tent_hom_2023": 178,
+      "tent_hom_2024": 173,
+      "proporcao_2024": 30.64
+    },
+    {
+      "uf": "AC",
+      "uf_nome": "Acre",
+      "tent_fem_2023": 28,
+      "tent_fem_2024": 52,
+      "taxa_2024": 11.85,
+      "variacao": 84.89,
+      "tent_hom_2023": 63,
+      "tent_hom_2024": 88,
+      "proporcao_2024": 59.09
+    },
+    {
+      "uf": "PB",
+      "uf_nome": "Paraíba",
+      "tent_fem_2023": 33,
+      "tent_fem_2024": 35,
+      "taxa_2024": 1.64,
+      "variacao": 5.54,
+      "tent_hom_2023": 105,
+      "tent_hom_2024": 113,
+      "proporcao_2024": 30.97
+    },
+    {
+      "uf": "RR",
+      "uf_nome": "Roraima",
+      "tent_fem_2023": 30,
+      "tent_fem_2024": 35,
+      "taxa_2024": 9.92,
+      "variacao": 13.24,
+      "tent_hom_2023": 58,
+      "tent_hom_2024": 83,
+      "proporcao_2024": 42.17
+    }
+  ],
+  "comparativo_uf": [
+    {
+      "uf": "SP",
+      "uf_nome": "São Paulo",
+      "consumado": 221,
+      "tentativa": 646,
+      "total": 867
+    },
+    {
+      "uf": "RJ",
+      "uf_nome": "Rio de Janeiro",
+      "consumado": 99,
+      "tentativa": 382,
+      "total": 481
+    },
+    {
+      "uf": "MG",
+      "uf_nome": "Minas Gerais",
+      "consumado": 186,
+      "tentativa": 248,
+      "total": 434
+    },
+    {
+      "uf": "BA",
+      "uf_nome": "Bahia",
+      "consumado": 115,
+      "tentativa": 250,
+      "total": 365
+    },
+    {
+      "uf": "RS",
+      "uf_nome": "Rio Grande do Sul",
+      "consumado": 85,
+      "tentativa": 235,
+      "total": 320
+    },
+    {
+      "uf": "PA",
+      "uf_nome": "Pará",
+      "consumado": 57,
+      "tentativa": 211,
+      "total": 268
+    },
+    {
+      "uf": "SC",
+      "uf_nome": "Santa Catarina",
+      "consumado": 57,
+      "tentativa": 196,
+      "total": 253
+    },
+    {
+      "uf": "GO",
+      "uf_nome": "Goiás",
+      "consumado": 56,
+      "tentativa": 187,
+      "total": 243
+    },
+    {
+      "uf": "PE",
+      "uf_nome": "Pernambuco",
+      "consumado": 82,
+      "tentativa": 154,
+      "total": 236
+    },
+    {
+      "uf": "PR",
+      "uf_nome": "Paraná",
+      "consumado": 81,
+      "tentativa": 130,
+      "total": 211
+    },
+    {
+      "uf": "MA",
+      "uf_nome": "Maranhão",
+      "consumado": 50,
+      "tentativa": 107,
+      "total": 157
+    },
+    {
+      "uf": "DF",
+      "uf_nome": "Distrito Federal",
+      "consumado": 31,
+      "tentativa": 111,
+      "total": 142
+    },
+    {
+      "uf": "AM",
+      "uf_nome": "Amazonas",
+      "consumado": 23,
+      "tentativa": 107,
+      "total": 130
+    },
+    {
+      "uf": "MS",
+      "uf_nome": "Mato Grosso do Sul",
+      "consumado": 30,
+      "tentativa": 91,
+      "total": 121
+    },
+    {
+      "uf": "ES",
+      "uf_nome": "Espírito Santo",
+      "consumado": 35,
+      "tentativa": 85,
+      "total": 120
+    },
+    {
+      "uf": "CE",
+      "uf_nome": "Ceará",
+      "consumado": 42,
+      "tentativa": 75,
+      "total": 117
+    },
+    {
+      "uf": "PI",
+      "uf_nome": "Piauí",
+      "consumado": 28,
+      "tentativa": 85,
+      "total": 113
+    },
+    {
+      "uf": "MT",
+      "uf_nome": "Mato Grosso",
+      "consumado": 46,
+      "tentativa": 66,
+      "total": 112
+    },
+    {
+      "uf": "AL",
+      "uf_nome": "Alagoas",
+      "consumado": 18,
+      "tentativa": 75,
+      "total": 93
+    },
+    {
+      "uf": "RN",
+      "uf_nome": "Rio Grande do Norte",
+      "consumado": 24,
+      "tentativa": 67,
+      "total": 91
+    },
+    {
+      "uf": "SE",
+      "uf_nome": "Sergipe",
+      "consumado": 16,
+      "tentativa": 69,
+      "total": 85
+    },
+    {
+      "uf": "TO",
+      "uf_nome": "Tocantins",
+      "consumado": 18,
+      "tentativa": 63,
+      "total": 81
+    },
+    {
+      "uf": "RO",
+      "uf_nome": "Rondônia",
+      "consumado": 21,
+      "tentativa": 53,
+      "total": 74
+    },
+    {
+      "uf": "PB",
+      "uf_nome": "Paraíba",
+      "consumado": 34,
+      "tentativa": 35,
+      "total": 69
+    },
+    {
+      "uf": "AC",
+      "uf_nome": "Acre",
+      "consumado": 10,
+      "tentativa": 52,
+      "total": 62
+    },
+    {
+      "uf": "AP",
+      "uf_nome": "Amapá",
+      "consumado": 4,
+      "tentativa": 55,
+      "total": 59
+    },
+    {
+      "uf": "RR",
+      "uf_nome": "Roraima",
+      "consumado": 6,
+      "tentativa": 35,
+      "total": 41
+    }
+  ],
+  "estupro_idade": {
+    "faixas_brasil": [
+      {
+        "faixa": "0-4",
+        "n2023": 80,
+        "n2024": 94
+      },
+      {
+        "faixa": "5-9",
+        "n2023": 263,
+        "n2024": 332
+      },
+      {
+        "faixa": "10-13",
+        "n2023": 1127,
+        "n2024": 1233
+      },
+      {
+        "faixa": "14-17",
+        "n2023": 1332,
+        "n2024": 1499
+      },
+      {
+        "faixa": "18-19",
+        "n2023": 207,
+        "n2024": 211
+      }
+    ],
+    "total_0_17": {
+      "n2023": 2802,
+      "n2024": 3158
+    },
+    "por_uf": [
+      {
+        "uf": "SP",
+        "uf_nome": "São Paulo",
+        "total_2023": 748,
+        "total_2024": 861
+      },
+      {
+        "uf": "PR",
+        "uf_nome": "Paraná",
+        "total_2023": 251,
+        "total_2024": 271
+      },
+      {
+        "uf": "SC",
+        "uf_nome": "Santa Catarina",
+        "total_2023": 186,
+        "total_2024": 216
+      },
+      {
+        "uf": "MG",
+        "uf_nome": "Minas Gerais",
+        "total_2023": 180,
+        "total_2024": 206
+      },
+      {
+        "uf": "BA",
+        "uf_nome": "Bahia",
+        "total_2023": 144,
+        "total_2024": 180
+      },
+      {
+        "uf": "RJ",
+        "uf_nome": "Rio de Janeiro",
+        "total_2023": 148,
+        "total_2024": 168
+      },
+      {
+        "uf": "RS",
+        "uf_nome": "Rio Grande do Sul",
+        "total_2023": 147,
+        "total_2024": 150
+      },
+      {
+        "uf": "PA",
+        "uf_nome": "Pará",
+        "total_2023": 143,
+        "total_2024": 125
+      },
+      {
+        "uf": "GO",
+        "uf_nome": "Goiás",
+        "total_2023": 107,
+        "total_2024": 117
+      },
+      {
+        "uf": "MS",
+        "uf_nome": "Mato Grosso do Sul",
+        "total_2023": 97,
+        "total_2024": 113
+      },
+      {
+        "uf": "DF",
+        "uf_nome": "Distrito Federal",
+        "total_2023": 102,
+        "total_2024": 108
+      },
+      {
+        "uf": "MT",
+        "uf_nome": "Mato Grosso",
+        "total_2023": 65,
+        "total_2024": 90
+      },
+      {
+        "uf": "PI",
+        "uf_nome": "Piauí",
+        "total_2023": 62,
+        "total_2024": 73
+      },
+      {
+        "uf": "PE",
+        "uf_nome": "Pernambuco",
+        "total_2023": 80,
+        "total_2024": 67
+      },
+      {
+        "uf": "RN",
+        "uf_nome": "Rio Grande do Norte",
+        "total_2023": 33,
+        "total_2024": 63
+      },
+      {
+        "uf": "MA",
+        "uf_nome": "Maranhão",
+        "total_2023": 48,
+        "total_2024": 58
+      },
+      {
+        "uf": "SE",
+        "uf_nome": "Sergipe",
+        "total_2023": 51,
+        "total_2024": 56
+      },
+      {
+        "uf": "AL",
+        "uf_nome": "Alagoas",
+        "total_2023": 29,
+        "total_2024": 52
+      },
+      {
+        "uf": "RR",
+        "uf_nome": "Roraima",
+        "total_2023": 12,
+        "total_2024": 48
+      },
+      {
+        "uf": "AP",
+        "uf_nome": "Amapá",
+        "total_2023": 43,
+        "total_2024": 40
+      },
+      {
+        "uf": "CE",
+        "uf_nome": "Ceará",
+        "total_2023": 67,
+        "total_2024": 39
+      },
+      {
+        "uf": "RO",
+        "uf_nome": "Rondônia",
+        "total_2023": 9,
+        "total_2024": 18
+      },
+      {
+        "uf": "PB",
+        "uf_nome": "Paraíba",
+        "total_2023": 10,
+        "total_2024": 16
+      },
+      {
+        "uf": "TO",
+        "uf_nome": "Tocantins",
+        "total_2023": 21,
+        "total_2024": 12
+      },
+      {
+        "uf": "AM",
+        "uf_nome": "Amazonas",
+        "total_2023": 11,
+        "total_2024": 7
+      },
+      {
+        "uf": "AC",
+        "uf_nome": "Acre",
+        "total_2023": 8,
+        "total_2024": 4
+      }
+    ]
+  },
+  "fonte": "Fórum Brasileiro de Segurança Pública — Anuário 2025",
+  "ano_referencia": "2023–2024"
+}

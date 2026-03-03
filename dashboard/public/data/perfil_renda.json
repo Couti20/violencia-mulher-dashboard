@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "titulo": "Perfil de Renda das Vítimas",
+    "descricao": "Distribuição das denúncias por faixa de renda da vítima.",
+    "fonte": "Disque 100 — ONDH (2024)"
+  },
+  "dados": [
+    {
+      "renda": "Não Informado",
+      "total": 4349226
+    },
+    {
+      "renda": "SEM RENDIMENTO",
+      "total": 45
+    },
+    {
+      "renda": "MAIS DE 2 A 5 SALÁRIOS MÍNIMOS",
+      "total": 3
+    },
+    {
+      "renda": "ATÉ 1/2 SALÁRIO MÍNIMO",
+      "total": 2
+    }
+  ]
+}

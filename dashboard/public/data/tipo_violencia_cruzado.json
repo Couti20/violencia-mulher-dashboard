@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "titulo": "Tipo de Violência — Denúncias vs. Notificações",
+    "descricao": "Comparação da tipologia de violência entre fontes. Uma vítima pode ter mais de um tipo registrado.",
+    "nota": "No SINAN cada tipo é um campo booleano. No Disque 100 o tipo foi extraído do campo hierárquico de texto.",
+    "fonte_a": "Disque 100 — ONDH (2024)",
+    "fonte_b": "SINAN — DATASUS (2024)"
+  },
+  "dados": [
+    {
+      "tipo": "Física",
+      "disque100": 1616506,
+      "sinan": 212180
+    },
+    {
+      "tipo": "Psicológica",
+      "disque100": 1721950,
+      "sinan": 95655
+    },
+    {
+      "tipo": "Sexual",
+      "disque100": 109815,
+      "sinan": 63315
+    },
+    {
+      "tipo": "Patrimonial",
+      "disque100": 864582,
+      "sinan": 8833
+    },
+    {
+      "tipo": "Outros",
+      "disque100": 285776,
+      "sinan": 0
+    }
+  ]
+}

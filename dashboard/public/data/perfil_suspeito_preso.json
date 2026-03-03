@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "titulo": "Situação Prisional do Suspeito",
+    "descricao": "Se o suspeito estava ou não preso no momento da denúncia.",
+    "fonte": "Disque 100 — ONDH (2024)"
+  },
+  "dados": [
+    {
+      "situacao": "NÃO PRESO / NÃO INFORMADO",
+      "total": 4176299
+    },
+    {
+      "situacao": "PENA (RECLUSÃO)",
+      "total": 60023
+    },
+    {
+      "situacao": "FLAGRANTE",
+      "total": 49036
+    },
+    {
+      "situacao": "TEMPORÁRIA",
+      "total": 35046
+    },
+    {
+      "situacao": "PENA (SEMI-ABERTO)",
+      "total": 15423
+    },
+    {
+      "situacao": "PREVENTIVA",
+      "total": 11884
+    },
+    {
+      "situacao": "MEDIDA SOCIOEDUCATIVA",
+      "total": 1565
+    }
+  ]
+}

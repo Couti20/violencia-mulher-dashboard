@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "titulo": "Perfil de Escolaridade das Vítimas",
+    "descricao": "Distribuição das denúncias por escolaridade da vítima.",
+    "fonte": "Disque 100 — ONDH (2024)"
+  },
+  "dados": [
+    {
+      "escolaridade": "Não Informado",
+      "total": 3420054
+    },
+    {
+      "escolaridade": "ENSINO FUNDAMENTAL INCOMPLETO",
+      "total": 371451
+    },
+    {
+      "escolaridade": "ANALFABETO/SEM INSTRUÇÃO",
+      "total": 212056
+    },
+    {
+      "escolaridade": "ENSINO MÉDIO COMPLETO",
+      "total": 148017
+    },
+    {
+      "escolaridade": "ENSINO MÉDIO INCOMPLETO",
+      "total": 61219
+    },
+    {
+      "escolaridade": "SUPERIOR COMPLETO",
+      "total": 51191
+    },
+    {
+      "escolaridade": "ENSINO FUNDAMENTAL COMPLETO",
+      "total": 46231
+    },
+    {
+      "escolaridade": "SUPERIOR INCOMPLETO",
+      "total": 27420
+    },
+    {
+      "escolaridade": "PÓS-GRADUAÇÃO",
+      "total": 8271
+    },
+    {
+      "escolaridade": "MESTRADO",
+      "total": 1651
+    },
+    {
+      "escolaridade": "DOUTORADO",
+      "total": 1503
+    },
+    {
+      "escolaridade": "PÓS-DOUTORADO",
+      "total": 212
+    }
+  ]
+}
