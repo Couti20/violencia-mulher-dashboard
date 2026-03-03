@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "titulo": "Denúncias vs. Notificações Hospitalares por Estado",
+    "descricao": "Compara o volume de ligações ao Disque 100 com notificações hospitalares do SINAN por Unidade Federativa em 2024.",
+    "fonte_a": "Disque 100 — ONDH (2024)",
+    "fonte_b": "SINAN — DATASUS (2024)"
+  },
+  "dados": [
+    {
+      "uf": "AC",
+      "disque100": 12160,
+      "sinan": 1746,
+      "ratio_denuncia_internacao": 6.96
+    },
+    {
+      "uf": "AL",
+      "disque100": 48863,
+      "sinan": 7004,
+      "ratio_denuncia_internacao": 6.98
+    },
+    {
+      "uf": "AM",
+      "disque100": 87502,
+      "sinan": 5849,
+      "ratio_denuncia_internacao": 14.96
+    },
+    {
+      "uf": "AP",
+      "disque100": 8475,
+      "sinan": 707,
+      "ratio_denuncia_internacao": 11.99
+    },
+    {
+      "uf": "BA",
+      "disque100": 231684,
+      "sinan": 15650,
+      "ratio_denuncia_internacao": 14.8
+    },
+    {
+      "uf": "CE",
+      "disque100": 142254,
+      "sinan": 20181,
+      "ratio_denuncia_internacao": 7.05
+    },
+    {
+      "uf": "DF",
+      "disque100": 86931,
+      "sinan": 7532,
+      "ratio_denuncia_internacao": 11.54
+    },
+    {
+      "uf": "ES",
+      "disque100": 96276,
+      "sinan": 14767,
+      "ratio_denuncia_internacao": 6.52
+    },
+    {
+      "uf": "GO",
+      "disque100": 121048,
+      "sinan": 12607,
+      "ratio_denuncia_internacao": 9.6
+    },
+    {
+      "uf": "MA",
+      "disque100": 65630,
+      "sinan": 4096,
+      "ratio_denuncia_internacao": 16.02
+    },
+    {
+      "uf": "MG",
+      "disque100": 486753,
+      "sinan": 41092,
+      "ratio_denuncia_internacao": 11.85
+    },
+    {
+      "uf": "MS",
+      "disque100": 67083,
+      "sinan": 8794,
+      "ratio_denuncia_internacao": 7.63
+    },
+    {
+      "uf": "MT",
+      "disque100": 39859,
+      "sinan": 4018,
+      "ratio_denuncia_internacao": 9.92
+    },
+    {
+      "uf": "PA",
+      "disque100": 77886,
+      "sinan": 8647,
+      "ratio_denuncia_internacao": 9.01
+    },
+    {
+      "uf": "PB",
+      "disque100": 61984,
+      "sinan": 4623,
+      "ratio_denuncia_internacao": 13.41
+    },
+    {
+      "uf": "PE",
+      "disque100": 169350,
+      "sinan": 20155,
+      "ratio_denuncia_internacao": 8.4
+    },
+    {
+      "uf": "PI",
+      "disque100": 48508,
+      "sinan": 4812,
+      "ratio_denuncia_internacao": 10.08
+    },
+    {
+      "uf": "PR",
+      "disque100": 164022,
+      "sinan": 37231,
+      "ratio_denuncia_internacao": 4.41
+    },
+    {
+      "uf": "RJ",
+      "disque100": 559975,
+      "sinan": 49678,
+      "ratio_denuncia_internacao": 11.27
+    },
+    {
+      "uf": "RN",
+      "disque100": 76550,
+      "sinan": 3956,
+      "ratio_denuncia_internacao": 19.35
+    },
+    {
+      "uf": "RO",
+      "disque100": 23983,
+      "sinan": 1843,
+      "ratio_denuncia_internacao": 13.01
+    },
+    {
+      "uf": "RR",
+      "disque100": 6187,
+      "sinan": 1662,
+      "ratio_denuncia_internacao": 3.72
+    },
+    {
+      "uf": "RS",
+      "disque100": 237993,
+      "sinan": 22624,
+      "ratio_denuncia_internacao": 10.52
+    },
+    {
+      "uf": "SC",
+      "disque100": 163215,
+      "sinan": 15586,
+      "ratio_denuncia_internacao": 10.47
+    },
+    {
+      "uf": "SE",
+      "disque100": 43196,
+      "sinan": 3376,
+      "ratio_denuncia_internacao": 12.8
+    },
+    {
+      "uf": "SP",
+      "disque100": 1168924,
+      "sinan": 102699,
+      "ratio_denuncia_internacao": 11.38
+    },
+    {
+      "uf": "TO",
+      "disque100": 17301,
+      "sinan": 4032,
+      "ratio_denuncia_internacao": 4.29
+    }
+  ]
+}

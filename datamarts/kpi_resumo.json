@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "titulo": "Indicadores Gerais — Painel Executivo",
+    "descricao": "KPIs de alto nível para os cards do topo do dashboard.",
+    "fonte_a": "Disque 100 — ONDH (2024)",
+    "fonte_b": "SINAN — DATASUS (2024)"
+  },
+  "total_registros": 4774243,
+  "sinan": {
+    "total": 424967,
+    "uf_mais_casos": {
+      "uf": "SP",
+      "total": 102699
+    },
+    "mes_mais_casos": {
+      "mes": "Set",
+      "total": 40703
+    },
+    "faixa_mais_casos": {
+      "faixa": "0 a 17",
+      "total": 114612
+    }
+  },
+  "disque100": {
+    "total": 4349276,
+    "uf_mais_casos": {
+      "uf": "SP",
+      "total": 1168924
+    },
+    "mes_mais_casos": {
+      "mes": "Out",
+      "total": 398738
+    },
+    "faixa_mais_casos": {
+      "faixa": "0 a 17",
+      "total": 1823714
+    }
+  }
+}

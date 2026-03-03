@@ -1,0 +1,1029 @@
+{
+  "fonte": "Fórum Brasileiro de Segurança Pública — Anuário Brasileiro de Segurança Pública 2025",
+  "ano_referencia": "2023-2024",
+  "feminicidio_total": {
+    "total_2024": 1475,
+    "por_uf": [
+      {
+        "uf": "SP",
+        "uf_nome": "São Paulo",
+        "regiao": "Sudeste",
+        "total": 221
+      },
+      {
+        "uf": "MG",
+        "uf_nome": "Minas Gerais",
+        "regiao": "Sudeste",
+        "total": 186
+      },
+      {
+        "uf": "BA",
+        "uf_nome": "Bahia",
+        "regiao": "Nordeste",
+        "total": 115
+      },
+      {
+        "uf": "RJ",
+        "uf_nome": "Rio de Janeiro",
+        "regiao": "Sudeste",
+        "total": 99
+      },
+      {
+        "uf": "RS",
+        "uf_nome": "Rio Grande do Sul",
+        "regiao": "Sul",
+        "total": 85
+      },
+      {
+        "uf": "PE",
+        "uf_nome": "Pernambuco",
+        "regiao": "Nordeste",
+        "total": 82
+      },
+      {
+        "uf": "PR",
+        "uf_nome": "Paraná",
+        "regiao": "Sul",
+        "total": 81
+      },
+      {
+        "uf": "SC",
+        "uf_nome": "Santa Catarina",
+        "regiao": "Sul",
+        "total": 57
+      },
+      {
+        "uf": "PA",
+        "uf_nome": "Pará",
+        "regiao": "Norte",
+        "total": 57
+      },
+      {
+        "uf": "GO",
+        "uf_nome": "Goiás",
+        "regiao": "Centro-Oeste",
+        "total": 56
+      },
+      {
+        "uf": "MA",
+        "uf_nome": "Maranhão",
+        "regiao": "Nordeste",
+        "total": 50
+      },
+      {
+        "uf": "MT",
+        "uf_nome": "Mato Grosso",
+        "regiao": "Centro-Oeste",
+        "total": 46
+      },
+      {
+        "uf": "CE",
+        "uf_nome": "Ceará",
+        "regiao": "Nordeste",
+        "total": 42
+      },
+      {
+        "uf": "ES",
+        "uf_nome": "Espírito Santo",
+        "regiao": "Sudeste",
+        "total": 35
+      },
+      {
+        "uf": "PB",
+        "uf_nome": "Paraíba",
+        "regiao": "Nordeste",
+        "total": 34
+      },
+      {
+        "uf": "DF",
+        "uf_nome": "Distrito Federal",
+        "regiao": "Centro-Oeste",
+        "total": 31
+      },
+      {
+        "uf": "MS",
+        "uf_nome": "Mato Grosso do Sul",
+        "regiao": "Centro-Oeste",
+        "total": 30
+      },
+      {
+        "uf": "PI",
+        "uf_nome": "Piauí",
+        "regiao": "Nordeste",
+        "total": 28
+      },
+      {
+        "uf": "RN",
+        "uf_nome": "Rio Grande do Norte",
+        "regiao": "Nordeste",
+        "total": 24
+      },
+      {
+        "uf": "AM",
+        "uf_nome": "Amazonas",
+        "regiao": "Norte",
+        "total": 23
+      },
+      {
+        "uf": "RO",
+        "uf_nome": "Rondônia",
+        "regiao": "Norte",
+        "total": 21
+      },
+      {
+        "uf": "TO",
+        "uf_nome": "Tocantins",
+        "regiao": "Norte",
+        "total": 18
+      },
+      {
+        "uf": "AL",
+        "uf_nome": "Alagoas",
+        "regiao": "Nordeste",
+        "total": 18
+      },
+      {
+        "uf": "SE",
+        "uf_nome": "Sergipe",
+        "regiao": "Nordeste",
+        "total": 16
+      },
+      {
+        "uf": "AC",
+        "uf_nome": "Acre",
+        "regiao": "Norte",
+        "total": 10
+      },
+      {
+        "uf": "RR",
+        "uf_nome": "Roraima",
+        "regiao": "Norte",
+        "total": 6
+      },
+      {
+        "uf": "AP",
+        "uf_nome": "Amapá",
+        "regiao": "Norte",
+        "total": 4
+      }
+    ]
+  },
+  "tabela_a": {
+    "label": "Feminicídio de Crianças e Adolescentes (0-17 anos)",
+    "brasil": {
+      "total_2023": 1516,
+      "total_2024": 1418,
+      "taxa_2024": 2.84,
+      "variacao_pct": -5.3,
+      "faixas": [
+        {
+          "faixa": "0-4 anos",
+          "total_2023": 531,
+          "total_2024": 396,
+          "taxa_2024": 3.1
+        },
+        {
+          "faixa": "5-9 anos",
+          "total_2023": 403,
+          "total_2024": 449,
+          "taxa_2024": 3.15
+        },
+        {
+          "faixa": "10-13 anos",
+          "total_2023": 303,
+          "total_2024": 297,
+          "taxa_2024": 2.6
+        },
+        {
+          "faixa": "14-17 anos",
+          "total_2023": 279,
+          "total_2024": 276,
+          "taxa_2024": 2.4
+        },
+        {
+          "faixa": "18-19 anos",
+          "total_2023": 36,
+          "total_2024": 24,
+          "taxa_2024": 0.4
+        }
+      ]
+    },
+    "por_uf": [
+      {
+        "uf": "SP",
+        "uf_nome": "São Paulo",
+        "regiao": "Sudeste",
+        "total_2023": 254,
+        "total_2024": 280,
+        "taxa_2024": 2.69,
+        "variacao_pct": 11.6
+      },
+      {
+        "uf": "BA",
+        "uf_nome": "Bahia",
+        "regiao": "Nordeste",
+        "total_2023": 230,
+        "total_2024": 173,
+        "taxa_2024": 4.89,
+        "variacao_pct": -23.4
+      },
+      {
+        "uf": "MG",
+        "uf_nome": "Minas Gerais",
+        "regiao": "Sudeste",
+        "total_2023": 90,
+        "total_2024": 101,
+        "taxa_2024": 2.18,
+        "variacao_pct": 13.5
+      },
+      {
+        "uf": "GO",
+        "uf_nome": "Goiás",
+        "regiao": "Centro-Oeste",
+        "total_2023": 98,
+        "total_2024": 97,
+        "taxa_2024": 5.48,
+        "variacao_pct": -0.7
+      },
+      {
+        "uf": "RS",
+        "uf_nome": "Rio Grande do Sul",
+        "regiao": "Sul",
+        "total_2023": 60,
+        "total_2024": 86,
+        "taxa_2024": 3.6,
+        "variacao_pct": 45.1
+      },
+      {
+        "uf": "PR",
+        "uf_nome": "Paraná",
+        "regiao": "Sul",
+        "total_2023": 83,
+        "total_2024": 77,
+        "taxa_2024": 2.78,
+        "variacao_pct": -6.5
+      },
+      {
+        "uf": "SC",
+        "uf_nome": "Santa Catarina",
+        "regiao": "Sul",
+        "total_2023": 67,
+        "total_2024": 72,
+        "taxa_2024": 3.91,
+        "variacao_pct": 6.4
+      },
+      {
+        "uf": "RJ",
+        "uf_nome": "Rio de Janeiro",
+        "regiao": "Sudeste",
+        "total_2023": 85,
+        "total_2024": 71,
+        "taxa_2024": 1.91,
+        "variacao_pct": -15.3
+      },
+      {
+        "uf": "MS",
+        "uf_nome": "Mato Grosso do Sul",
+        "regiao": "Centro-Oeste",
+        "total_2023": 64,
+        "total_2024": 52,
+        "taxa_2024": 6.72,
+        "variacao_pct": -18.5
+      },
+      {
+        "uf": "MT",
+        "uf_nome": "Mato Grosso",
+        "regiao": "Centro-Oeste",
+        "total_2023": 60,
+        "total_2024": 46,
+        "taxa_2024": 4.41,
+        "variacao_pct": -23.8
+      },
+      {
+        "uf": "PI",
+        "uf_nome": "Piauí",
+        "regiao": "Nordeste",
+        "total_2023": 44,
+        "total_2024": 45,
+        "taxa_2024": 5.34,
+        "variacao_pct": 4.1
+      },
+      {
+        "uf": "PA",
+        "uf_nome": "Pará",
+        "regiao": "Norte",
+        "total_2023": 65,
+        "total_2024": 37,
+        "taxa_2024": 1.49,
+        "variacao_pct": -42.1
+      },
+      {
+        "uf": "AP",
+        "uf_nome": "Amapá",
+        "regiao": "Norte",
+        "total_2023": 44,
+        "total_2024": 36,
+        "taxa_2024": 13.94,
+        "variacao_pct": -17.1
+      },
+      {
+        "uf": "RO",
+        "uf_nome": "Rondônia",
+        "regiao": "Norte",
+        "total_2023": 37,
+        "total_2024": 35,
+        "taxa_2024": 7.51,
+        "variacao_pct": -4.2
+      },
+      {
+        "uf": "AL",
+        "uf_nome": "Alagoas",
+        "regiao": "Nordeste",
+        "total_2023": 17,
+        "total_2024": 28,
+        "taxa_2024": 3.22,
+        "variacao_pct": 67.3
+      },
+      {
+        "uf": "PE",
+        "uf_nome": "Pernambuco",
+        "regiao": "Nordeste",
+        "total_2023": 17,
+        "total_2024": 28,
+        "taxa_2024": 1.17,
+        "variacao_pct": 67.4
+      },
+      {
+        "uf": "SE",
+        "uf_nome": "Sergipe",
+        "regiao": "Nordeste",
+        "total_2023": 32,
+        "total_2024": 27,
+        "taxa_2024": 4.64,
+        "variacao_pct": -14.3
+      },
+      {
+        "uf": "MA",
+        "uf_nome": "Maranhão",
+        "regiao": "Nordeste",
+        "total_2023": 45,
+        "total_2024": 23,
+        "taxa_2024": 1.15,
+        "variacao_pct": -47.6
+      },
+      {
+        "uf": "RN",
+        "uf_nome": "Rio Grande do Norte",
+        "regiao": "Nordeste",
+        "total_2023": 24,
+        "total_2024": 20,
+        "taxa_2024": 2.43,
+        "variacao_pct": -15.2
+      },
+      {
+        "uf": "RR",
+        "uf_nome": "Roraima",
+        "regiao": "Norte",
+        "total_2023": 17,
+        "total_2024": 19,
+        "taxa_2024": 7.88,
+        "variacao_pct": 9.8
+      },
+      {
+        "uf": "TO",
+        "uf_nome": "Tocantins",
+        "regiao": "Norte",
+        "total_2023": 15,
+        "total_2024": 19,
+        "taxa_2024": 4.37,
+        "variacao_pct": 28.0
+      },
+      {
+        "uf": "AC",
+        "uf_nome": "Acre",
+        "regiao": "Norte",
+        "total_2023": 16,
+        "total_2024": 15,
+        "taxa_2024": 5.43,
+        "variacao_pct": -4.4
+      },
+      {
+        "uf": "DF",
+        "uf_nome": "Distrito Federal",
+        "regiao": "Centro-Oeste",
+        "total_2023": 19,
+        "total_2024": 15,
+        "taxa_2024": 2.13,
+        "variacao_pct": -19.6
+      },
+      {
+        "uf": "CE",
+        "uf_nome": "Ceará",
+        "regiao": "Nordeste",
+        "total_2023": 10,
+        "total_2024": 7,
+        "taxa_2024": 0.31,
+        "variacao_pct": -29.0
+      },
+      {
+        "uf": "AM",
+        "uf_nome": "Amazonas",
+        "regiao": "Norte",
+        "total_2023": 22,
+        "total_2024": 5,
+        "taxa_2024": 0.36,
+        "variacao_pct": -77.1
+      },
+      {
+        "uf": "PB",
+        "uf_nome": "Paraíba",
+        "regiao": "Nordeste",
+        "total_2023": 1,
+        "total_2024": 4,
+        "taxa_2024": 0.39,
+        "variacao_pct": 305.0
+      },
+      {
+        "uf": "ES",
+        "uf_nome": "Espírito Santo",
+        "regiao": "Sudeste",
+        "total_2023": 0,
+        "total_2024": 0,
+        "taxa_2024": 0.0,
+        "variacao_pct": 0.0
+      }
+    ]
+  },
+  "tabela_b": {
+    "label": "Mortes Violentas Intencionais — Crianças e Adolescentes (0-17 anos)",
+    "brasil": {
+      "total_2023": 2802,
+      "total_2024": 3158,
+      "taxa_2024": 6.32,
+      "variacao_pct": 14.1,
+      "faixas": [
+        {
+          "faixa": "0-4 anos",
+          "total_2023": 80,
+          "total_2024": 94,
+          "taxa_2024": 0.74
+        },
+        {
+          "faixa": "5-9 anos",
+          "total_2023": 263,
+          "total_2024": 332,
+          "taxa_2024": 2.33
+        },
+        {
+          "faixa": "10-13 anos",
+          "total_2023": 1127,
+          "total_2024": 1233,
+          "taxa_2024": 10.81
+        },
+        {
+          "faixa": "14-17 anos",
+          "total_2023": 1332,
+          "total_2024": 1499,
+          "taxa_2024": 13.01
+        },
+        {
+          "faixa": "18-19 anos",
+          "total_2023": 207,
+          "total_2024": 211,
+          "taxa_2024": 3.52
+        }
+      ]
+    },
+    "por_uf": [
+      {
+        "uf": "SP",
+        "uf_nome": "São Paulo",
+        "regiao": "Sudeste",
+        "total_2023": 748,
+        "total_2024": 861,
+        "taxa_2024": 8.27,
+        "variacao_pct": 16.5
+      },
+      {
+        "uf": "PR",
+        "uf_nome": "Paraná",
+        "regiao": "Sul",
+        "total_2023": 251,
+        "total_2024": 271,
+        "taxa_2024": 9.8,
+        "variacao_pct": 8.8
+      },
+      {
+        "uf": "SC",
+        "uf_nome": "Santa Catarina",
+        "regiao": "Sul",
+        "total_2023": 186,
+        "total_2024": 216,
+        "taxa_2024": 11.73,
+        "variacao_pct": 15.0
+      },
+      {
+        "uf": "MG",
+        "uf_nome": "Minas Gerais",
+        "regiao": "Sudeste",
+        "total_2023": 180,
+        "total_2024": 206,
+        "taxa_2024": 4.45,
+        "variacao_pct": 15.8
+      },
+      {
+        "uf": "BA",
+        "uf_nome": "Bahia",
+        "regiao": "Nordeste",
+        "total_2023": 144,
+        "total_2024": 180,
+        "taxa_2024": 5.08,
+        "variacao_pct": 27.2
+      },
+      {
+        "uf": "RJ",
+        "uf_nome": "Rio de Janeiro",
+        "regiao": "Sudeste",
+        "total_2023": 148,
+        "total_2024": 168,
+        "taxa_2024": 4.52,
+        "variacao_pct": 15.1
+      },
+      {
+        "uf": "RS",
+        "uf_nome": "Rio Grande do Sul",
+        "regiao": "Sul",
+        "total_2023": 147,
+        "total_2024": 150,
+        "taxa_2024": 6.28,
+        "variacao_pct": 3.3
+      },
+      {
+        "uf": "PA",
+        "uf_nome": "Pará",
+        "regiao": "Norte",
+        "total_2023": 143,
+        "total_2024": 125,
+        "taxa_2024": 5.03,
+        "variacao_pct": -11.1
+      },
+      {
+        "uf": "GO",
+        "uf_nome": "Goiás",
+        "regiao": "Centro-Oeste",
+        "total_2023": 107,
+        "total_2024": 117,
+        "taxa_2024": 6.61,
+        "variacao_pct": 9.7
+      },
+      {
+        "uf": "MS",
+        "uf_nome": "Mato Grosso do Sul",
+        "regiao": "Centro-Oeste",
+        "total_2023": 97,
+        "total_2024": 113,
+        "taxa_2024": 14.61,
+        "variacao_pct": 16.9
+      },
+      {
+        "uf": "DF",
+        "uf_nome": "Distrito Federal",
+        "regiao": "Centro-Oeste",
+        "total_2023": 102,
+        "total_2024": 108,
+        "taxa_2024": 15.36,
+        "variacao_pct": 7.8
+      },
+      {
+        "uf": "MT",
+        "uf_nome": "Mato Grosso",
+        "regiao": "Centro-Oeste",
+        "total_2023": 65,
+        "total_2024": 90,
+        "taxa_2024": 8.63,
+        "variacao_pct": 37.7
+      },
+      {
+        "uf": "PI",
+        "uf_nome": "Piauí",
+        "regiao": "Nordeste",
+        "total_2023": 62,
+        "total_2024": 73,
+        "taxa_2024": 8.67,
+        "variacao_pct": 19.9
+      },
+      {
+        "uf": "PE",
+        "uf_nome": "Pernambuco",
+        "regiao": "Nordeste",
+        "total_2023": 80,
+        "total_2024": 67,
+        "taxa_2024": 2.8,
+        "variacao_pct": -14.9
+      },
+      {
+        "uf": "RN",
+        "uf_nome": "Rio Grande do Norte",
+        "regiao": "Nordeste",
+        "total_2023": 33,
+        "total_2024": 63,
+        "taxa_2024": 7.65,
+        "variacao_pct": 94.2
+      },
+      {
+        "uf": "MA",
+        "uf_nome": "Maranhão",
+        "regiao": "Nordeste",
+        "total_2023": 48,
+        "total_2024": 58,
+        "taxa_2024": 2.9,
+        "variacao_pct": 23.9
+      },
+      {
+        "uf": "SE",
+        "uf_nome": "Sergipe",
+        "regiao": "Nordeste",
+        "total_2023": 51,
+        "total_2024": 56,
+        "taxa_2024": 9.61,
+        "variacao_pct": 11.6
+      },
+      {
+        "uf": "AL",
+        "uf_nome": "Alagoas",
+        "regiao": "Nordeste",
+        "total_2023": 29,
+        "total_2024": 52,
+        "taxa_2024": 5.98,
+        "variacao_pct": 82.1
+      },
+      {
+        "uf": "RR",
+        "uf_nome": "Roraima",
+        "regiao": "Norte",
+        "total_2023": 12,
+        "total_2024": 48,
+        "taxa_2024": 19.91,
+        "variacao_pct": 293.0
+      },
+      {
+        "uf": "AP",
+        "uf_nome": "Amapá",
+        "regiao": "Norte",
+        "total_2023": 43,
+        "total_2024": 40,
+        "taxa_2024": 15.49,
+        "variacao_pct": -5.7
+      },
+      {
+        "uf": "CE",
+        "uf_nome": "Ceará",
+        "regiao": "Nordeste",
+        "total_2023": 67,
+        "total_2024": 39,
+        "taxa_2024": 1.72,
+        "variacao_pct": -41.0
+      },
+      {
+        "uf": "RO",
+        "uf_nome": "Rondônia",
+        "regiao": "Norte",
+        "total_2023": 9,
+        "total_2024": 18,
+        "taxa_2024": 3.86,
+        "variacao_pct": 102.5
+      },
+      {
+        "uf": "PB",
+        "uf_nome": "Paraíba",
+        "regiao": "Nordeste",
+        "total_2023": 10,
+        "total_2024": 16,
+        "taxa_2024": 1.56,
+        "variacao_pct": 62.0
+      },
+      {
+        "uf": "TO",
+        "uf_nome": "Tocantins",
+        "regiao": "Norte",
+        "total_2023": 21,
+        "total_2024": 12,
+        "taxa_2024": 2.76,
+        "variacao_pct": -42.3
+      },
+      {
+        "uf": "AM",
+        "uf_nome": "Amazonas",
+        "regiao": "Norte",
+        "total_2023": 11,
+        "total_2024": 7,
+        "taxa_2024": 0.51,
+        "variacao_pct": -35.8
+      },
+      {
+        "uf": "AC",
+        "uf_nome": "Acre",
+        "regiao": "Norte",
+        "total_2023": 8,
+        "total_2024": 4,
+        "taxa_2024": 1.45,
+        "variacao_pct": -49.0
+      },
+      {
+        "uf": "ES",
+        "uf_nome": "Espírito Santo",
+        "regiao": "Sudeste",
+        "total_2023": 0,
+        "total_2024": 0,
+        "taxa_2024": 0.0,
+        "variacao_pct": 0.0
+      }
+    ]
+  },
+  "tabela_c": {
+    "label": "Estupro e Estupro de Vulnerável — Crianças e Adolescentes (0-17 anos)",
+    "brasil": {
+      "total_2023": 1264,
+      "total_2024": 1365,
+      "taxa_2024": 2.87,
+      "variacao_pct": 9.3,
+      "faixas": [
+        {
+          "faixa": "0-4 anos",
+          "total_2023": 290,
+          "total_2024": 285,
+          "taxa_2024": 2.35
+        },
+        {
+          "faixa": "5-9 anos",
+          "total_2023": 358,
+          "total_2024": 438,
+          "taxa_2024": 3.23
+        },
+        {
+          "faixa": "10-13 anos",
+          "total_2023": 343,
+          "total_2024": 349,
+          "taxa_2024": 3.22
+        },
+        {
+          "faixa": "14-17 anos",
+          "total_2023": 273,
+          "total_2024": 293,
+          "taxa_2024": 2.67
+        },
+        {
+          "faixa": "18-19 anos",
+          "total_2023": 39,
+          "total_2024": 44,
+          "taxa_2024": 0.77
+        }
+      ]
+    },
+    "por_uf": [
+      {
+        "uf": "SP",
+        "uf_nome": "São Paulo",
+        "regiao": "Sudeste",
+        "total_2023": 183,
+        "total_2024": 213,
+        "taxa_2024": 2.05,
+        "variacao_pct": 17.8
+      },
+      {
+        "uf": "MG",
+        "uf_nome": "Minas Gerais",
+        "regiao": "Sudeste",
+        "total_2023": 145,
+        "total_2024": 148,
+        "taxa_2024": 3.2,
+        "variacao_pct": 3.3
+      },
+      {
+        "uf": "SC",
+        "uf_nome": "Santa Catarina",
+        "regiao": "Sul",
+        "total_2023": 145,
+        "total_2024": 127,
+        "taxa_2024": 6.89,
+        "variacao_pct": -13.3
+      },
+      {
+        "uf": "BA",
+        "uf_nome": "Bahia",
+        "regiao": "Nordeste",
+        "total_2023": 80,
+        "total_2024": 100,
+        "taxa_2024": 2.82,
+        "variacao_pct": 27.2
+      },
+      {
+        "uf": "RS",
+        "uf_nome": "Rio Grande do Sul",
+        "regiao": "Sul",
+        "total_2023": 99,
+        "total_2024": 97,
+        "taxa_2024": 4.06,
+        "variacao_pct": -0.8
+      },
+      {
+        "uf": "RJ",
+        "uf_nome": "Rio de Janeiro",
+        "regiao": "Sudeste",
+        "total_2023": 72,
+        "total_2024": 87,
+        "taxa_2024": 2.34,
+        "variacao_pct": 22.5
+      },
+      {
+        "uf": "PR",
+        "uf_nome": "Paraná",
+        "regiao": "Sul",
+        "total_2023": 76,
+        "total_2024": 84,
+        "taxa_2024": 3.04,
+        "variacao_pct": 11.3
+      },
+      {
+        "uf": "GO",
+        "uf_nome": "Goiás",
+        "regiao": "Centro-Oeste",
+        "total_2023": 90,
+        "total_2024": 78,
+        "taxa_2024": 4.41,
+        "variacao_pct": -13.1
+      },
+      {
+        "uf": "MS",
+        "uf_nome": "Mato Grosso do Sul",
+        "regiao": "Centro-Oeste",
+        "total_2023": 69,
+        "total_2024": 72,
+        "taxa_2024": 9.31,
+        "variacao_pct": 4.7
+      },
+      {
+        "uf": "PB",
+        "uf_nome": "Paraíba",
+        "regiao": "Nordeste",
+        "total_2023": 0,
+        "total_2024": 40,
+        "taxa_2024": 3.89,
+        "variacao_pct": 0.0
+      },
+      {
+        "uf": "PI",
+        "uf_nome": "Piauí",
+        "regiao": "Nordeste",
+        "total_2023": 31,
+        "total_2024": 40,
+        "taxa_2024": 4.75,
+        "variacao_pct": 31.4
+      },
+      {
+        "uf": "DF",
+        "uf_nome": "Distrito Federal",
+        "regiao": "Centro-Oeste",
+        "total_2023": 26,
+        "total_2024": 33,
+        "taxa_2024": 4.69,
+        "variacao_pct": 29.2
+      },
+      {
+        "uf": "MT",
+        "uf_nome": "Mato Grosso",
+        "regiao": "Centro-Oeste",
+        "total_2023": 47,
+        "total_2024": 33,
+        "taxa_2024": 3.17,
+        "variacao_pct": -30.2
+      },
+      {
+        "uf": "RN",
+        "uf_nome": "Rio Grande do Norte",
+        "regiao": "Nordeste",
+        "total_2023": 28,
+        "total_2024": 33,
+        "taxa_2024": 4.01,
+        "variacao_pct": 19.9
+      },
+      {
+        "uf": "PA",
+        "uf_nome": "Pará",
+        "regiao": "Norte",
+        "total_2023": 15,
+        "total_2024": 25,
+        "taxa_2024": 1.01,
+        "variacao_pct": 69.6
+      },
+      {
+        "uf": "AL",
+        "uf_nome": "Alagoas",
+        "regiao": "Nordeste",
+        "total_2023": 9,
+        "total_2024": 23,
+        "taxa_2024": 2.64,
+        "variacao_pct": 159.5
+      },
+      {
+        "uf": "SE",
+        "uf_nome": "Sergipe",
+        "regiao": "Nordeste",
+        "total_2023": 33,
+        "total_2024": 23,
+        "taxa_2024": 3.95,
+        "variacao_pct": -29.2
+      },
+      {
+        "uf": "TO",
+        "uf_nome": "Tocantins",
+        "regiao": "Norte",
+        "total_2023": 20,
+        "total_2024": 21,
+        "taxa_2024": 4.84,
+        "variacao_pct": 6.1
+      },
+      {
+        "uf": "AP",
+        "uf_nome": "Amapá",
+        "regiao": "Norte",
+        "total_2023": 17,
+        "total_2024": 17,
+        "taxa_2024": 6.58,
+        "variacao_pct": 1.4
+      },
+      {
+        "uf": "RO",
+        "uf_nome": "Rondônia",
+        "regiao": "Norte",
+        "total_2023": 19,
+        "total_2024": 15,
+        "taxa_2024": 3.22,
+        "variacao_pct": -20.1
+      },
+      {
+        "uf": "AM",
+        "uf_nome": "Amazonas",
+        "regiao": "Norte",
+        "total_2023": 12,
+        "total_2024": 14,
+        "taxa_2024": 1.02,
+        "variacao_pct": 17.8
+      },
+      {
+        "uf": "CE",
+        "uf_nome": "Ceará",
+        "regiao": "Nordeste",
+        "total_2023": 14,
+        "total_2024": 12,
+        "taxa_2024": 0.53,
+        "variacao_pct": -13.1
+      },
+      {
+        "uf": "MA",
+        "uf_nome": "Maranhão",
+        "regiao": "Nordeste",
+        "total_2023": 24,
+        "total_2024": 12,
+        "taxa_2024": 0.6,
+        "variacao_pct": -48.7
+      },
+      {
+        "uf": "AC",
+        "uf_nome": "Acre",
+        "regiao": "Norte",
+        "total_2023": 7,
+        "total_2024": 9,
+        "taxa_2024": 3.26,
+        "variacao_pct": 31.1
+      },
+      {
+        "uf": "RR",
+        "uf_nome": "Roraima",
+        "regiao": "Norte",
+        "total_2023": 3,
+        "total_2024": 9,
+        "taxa_2024": 3.73,
+        "variacao_pct": 194.8
+      },
+      {
+        "uf": "ES",
+        "uf_nome": "Espírito Santo",
+        "regiao": "Sudeste",
+        "total_2023": 0,
+        "total_2024": 0,
+        "taxa_2024": 0.0,
+        "variacao_pct": 0.0
+      },
+      {
+        "uf": "PE",
+        "uf_nome": "Pernambuco",
+        "regiao": "Nordeste",
+        "total_2023": 0,
+        "total_2024": 0,
+        "taxa_2024": 0.0,
+        "variacao_pct": 0.0
+      }
+    ]
+  }
+}

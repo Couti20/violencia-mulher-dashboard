@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "titulo": "Evolução Mensal — Denúncias vs. Notificações (2024)",
+    "descricao": "Série temporal mês a mês comparando Disque 100 e SINAN ao longo de 2024.",
+    "nota": "Sazonalidade pode indicar relação com datas festivas, álcool e férias.",
+    "fonte_a": "Disque 100 — ONDH (2024)",
+    "fonte_b": "SINAN — DATASUS (2024)"
+  },
+  "dados": [
+    {
+      "mes": "Jan",
+      "mes_num": 1,
+      "disque100": 338256,
+      "sinan": 37344
+    },
+    {
+      "mes": "Fev",
+      "mes_num": 2,
+      "disque100": 341291,
+      "sinan": 34077
+    },
+    {
+      "mes": "Mar",
+      "mes_num": 3,
+      "disque100": 356895,
+      "sinan": 35672
+    },
+    {
+      "mes": "Abr",
+      "mes_num": 4,
+      "disque100": 370146,
+      "sinan": 33632
+    },
+    {
+      "mes": "Mai",
+      "mes_num": 5,
+      "disque100": 384156,
+      "sinan": 33284
+    },
+    {
+      "mes": "Jun",
+      "mes_num": 6,
+      "disque100": 386149,
+      "sinan": 34974
+    },
+    {
+      "mes": "Jul",
+      "mes_num": 7,
+      "disque100": 392765,
+      "sinan": 32934
+    },
+    {
+      "mes": "Ago",
+      "mes_num": 8,
+      "disque100": 345488,
+      "sinan": 37424
+    },
+    {
+      "mes": "Set",
+      "mes_num": 9,
+      "disque100": 383547,
+      "sinan": 40703
+    },
+    {
+      "mes": "Out",
+      "mes_num": 10,
+      "disque100": 398738,
+      "sinan": 39514
+    },
+    {
+      "mes": "Nov",
+      "mes_num": 11,
+      "disque100": 348069,
+      "sinan": 35284
+    },
+    {
+      "mes": "Dez",
+      "mes_num": 12,
+      "disque100": 303776,
+      "sinan": 30125
+    }
+  ]
+}

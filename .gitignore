@@ -1,0 +1,25 @@
+# Datasets brutos (muito grandes para o GitHub)
+*.csv
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Ambiente
+*.local
+.env

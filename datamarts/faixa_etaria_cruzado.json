@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "titulo": "Perfil Etário — Denúncias vs. Notificações",
+    "descricao": "Distribuição por faixa etária harmonizada entre as duas fontes.",
+    "nota": "As faixas do Disque 100 (granulares, 5 em 5 anos) foram remapeadas para as faixas do SINAN por critério de ponto médio.",
+    "fonte_a": "Disque 100 — ONDH (2024)",
+    "fonte_b": "SINAN — DATASUS (2024)"
+  },
+  "dados": [
+    {
+      "faixa_etaria": "0 a 17",
+      "disque100": 1823714,
+      "sinan": 114612
+    },
+    {
+      "faixa_etaria": "18 a 25",
+      "disque100": 165479,
+      "sinan": 81255
+    },
+    {
+      "faixa_etaria": "26 a 35",
+      "disque100": 289403,
+      "sinan": 89076
+    },
+    {
+      "faixa_etaria": "36 a 45",
+      "disque100": 340935,
+      "sinan": 66881
+    },
+    {
+      "faixa_etaria": "46 a 59",
+      "disque100": 396139,
+      "sinan": 40978
+    },
+    {
+      "faixa_etaria": "60+",
+      "disque100": 1314545,
+      "sinan": 24838
+    },
+    {
+      "faixa_etaria": "Não Informado",
+      "disque100": 19061,
+      "sinan": 7327
+    }
+  ]
+}

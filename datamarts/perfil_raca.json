@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "titulo": "Perfil Racial das Vítimas",
+    "descricao": "Distribuição das denúncias por raça/cor da vítima.",
+    "nota": "Dado exclusivo do Disque 100. O SINAN não possui esta variável no recorte analisado.",
+    "fonte": "Disque 100 — ONDH (2024)"
+  },
+  "dados": [
+    {
+      "raca": "BRANCA",
+      "total": 1794009
+    },
+    {
+      "raca": "PARDA",
+      "total": 1598653
+    },
+    {
+      "raca": "PRETA",
+      "total": 495951
+    },
+    {
+      "raca": "NÃO INFORMADO",
+      "total": 418111
+    },
+    {
+      "raca": "INDÍGENA",
+      "total": 20584
+    },
+    {
+      "raca": "AMARELA",
+      "total": 16395
+    },
+    {
+      "raca": "Não Informado",
+      "total": 5573
+    }
+  ]
+}
